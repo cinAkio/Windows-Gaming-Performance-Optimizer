@@ -12,6 +12,7 @@ A universal lightweight script that will terminate unnecessary Windows services,
 
 # All actions can be configured in the "config.ini" file.
 Example:
+
 <img width="905" height="318" alt="grafik" src="https://github.com/user-attachments/assets/ea77124e-299b-4b7a-beec-45f53e53fb05" />
 
 # The Scipt will stay active in the background while Any Launcher is running.
